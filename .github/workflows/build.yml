@@ -78,13 +78,13 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Download compose-webview artifacts
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: maven-local-composewebview
           path: ~/.m2/repository/io/github/kdroidfilter/
 
       - name: Download gradle-plugin artifacts
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: maven-local-gradle-plugin
           path: ~/.m2/repository/dev/krtirtho/spotube/
@@ -120,13 +120,13 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Download compose-webview artifacts
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: maven-local-composewebview
           path: ~/.m2/repository/io/github/kdroidfilter/
 
       - name: Download gradle-plugin artifacts
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: maven-local-gradle-plugin
           path: ~/.m2/repository/dev/krtirtho/spotube/
@@ -180,13 +180,13 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Download compose-webview artifacts
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: maven-local-composewebview
           path: ~/.m2/repository/io/github/kdroidfilter/
 
       - name: Download gradle-plugin artifacts
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: maven-local-gradle-plugin
           path: ~/.m2/repository/dev/krtirtho/spotube/
@@ -226,13 +226,13 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Download compose-webview artifacts
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: maven-local-composewebview
           path: ~/.m2/repository/io/github/kdroidfilter/
 
       - name: Download gradle-plugin artifacts
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: maven-local-gradle-plugin
           path: ~/.m2/repository/dev/krtirtho/spotube/
@@ -263,13 +263,13 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Download compose-webview artifacts
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: maven-local-composewebview
           path: ~/.m2/repository/io/github/kdroidfilter/
 
       - name: Download gradle-plugin artifacts
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: maven-local-gradle-plugin
           path: ~/.m2/repository/dev/krtirtho/spotube/
