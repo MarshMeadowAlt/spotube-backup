@@ -18,14 +18,14 @@ jobs:
     runs-on: macos-latest
     steps:
       - name: Checkout ComposeNativeWebview
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: ${{ env.COMPOSE_WEBVIEW_REPO }}
           ref: ${{ env.COMPOSE_WEBVIEW_COMMIT }}
           path: compose-webview
 
       - name: Checkout gradle-plugin
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: ${{ env.GRADLE_PLUGIN_REPO }}
           token: ${{ secrets.GH_PAT }}
@@ -75,7 +75,7 @@ jobs:
     needs: prepare-deps
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Download compose-webview artifacts
         uses: actions/download-artifact@v4
@@ -117,7 +117,7 @@ jobs:
     needs: prepare-deps
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Download compose-webview artifacts
         uses: actions/download-artifact@v4
@@ -177,7 +177,7 @@ jobs:
     needs: prepare-deps
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Download compose-webview artifacts
         uses: actions/download-artifact@v4
@@ -223,7 +223,7 @@ jobs:
     needs: prepare-deps
     runs-on: macos-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Download compose-webview artifacts
         uses: actions/download-artifact@v4
@@ -260,7 +260,7 @@ jobs:
     needs: prepare-deps
     runs-on: macos-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Download compose-webview artifacts
         uses: actions/download-artifact@v4
