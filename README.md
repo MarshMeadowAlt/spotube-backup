@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/spotube](https://github.com/MarshMeadow/spotube)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 <div align="center">
   <img width="600" src="assets/branding/spotube_banner.png" alt="Spotube Logo">
 
