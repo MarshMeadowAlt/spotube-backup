@@ -59,13 +59,13 @@ jobs:
           ./gradlew publishToMavenLocal
 
       - name: Upload compose-webview artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: maven-local-composewebview
           path: ~/.m2/repository/io/github/kdroidfilter/
 
       - name: Upload gradle-plugin artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: maven-local-gradle-plugin
           path: ~/.m2/repository/dev/krtirtho/spotube/
@@ -101,13 +101,13 @@ jobs:
         run: ./gradlew :composeApp:assembleRelease
 
       - name: Upload APK
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: android-apk
           path: composeApp/build/outputs/apk/release/*.apk
 
       - name: Upload AAB
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: android-aab
           path: composeApp/build/outputs/bundle/release/*.aab
@@ -155,19 +155,19 @@ jobs:
         run: ./gradlew :composeApp:packageReleaseAppImage
 
       - name: Upload DEB
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: linux-deb
           path: composeApp/build/compose/binaries/main-release/**/*.deb
 
       - name: Upload RPM
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: linux-rpm
           path: composeApp/build/compose/binaries/main-release/**/*.rpm
 
       - name: Upload AppImage
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: linux-appimage
           path: composeApp/build/compose/binaries/main-release/**/*.AppImage
@@ -207,13 +207,13 @@ jobs:
         run: ./gradlew :composeApp:packageReleaseExe
 
       - name: Upload MSI
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: windows-msi
           path: composeApp/build/compose/binaries/main-release/**/*.msi
 
       - name: Upload EXE
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: windows-exe
           path: composeApp/build/compose/binaries/main-release/**/*.exe
@@ -250,7 +250,7 @@ jobs:
         run: ./gradlew :composeApp:packageReleaseDmg
 
       - name: Upload DMG
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: macos-dmg
           path: composeApp/build/compose/binaries/main-release/**/*.dmg
@@ -301,7 +301,7 @@ jobs:
             build
 
       - name: Upload .app
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: ios-app
           path: build/ios/*.app
